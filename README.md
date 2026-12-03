@@ -1,7 +1,7 @@
 # 🕷️ ScrapeForge AI™ — Python Playwright Anti-Detect Web Scraper Starter
 
 > **Extract Clean Business Data Without Getting Blocked by Bot Detection**  
-> *Pro Edition (Google Maps Pipeline + Gemini AI Qualification):* [Get ScrapeForge Pro ($47) ↗](https://notionmaster001.gumroad.com/l/iqlfqj) · *Live Portal:* [notion-master-showcase.vercel.app](https://notion-master-showcase.vercel.app/product/scrapeforge-ai)
+> *Pro Edition (Google Maps Pipeline + Gemini AI Qualification):* [Get ScrapeForge Pro ($47) ↗](https://notionmaster001.gumroad.com/l/iqlfqj) · *Live Portal:* [notion-master-showcase-two.vercel.app](https://notion-master-showcase-two.vercel.app/product/scrapeforge-ai)
 
 ---
 
@@ -46,7 +46,7 @@ python scraper_sample.py
 | **Commercial Operating Rights** | MIT | **✅ Unlimited Client Lead Generation Rights** |
 
 👉 **[Unlock Full Google Maps & AI Lead Pipeline on Gumroad ($47) ↗](https://notionmaster001.gumroad.com/l/iqlfqj)**  
-👉 **[View Scraper Architecture on Showcase Portal ↗](https://notion-master-showcase.vercel.app/product/scrapeforge-ai)**
+👉 **[View Scraper Architecture on Showcase Portal ↗](https://notion-master-showcase-two.vercel.app/product/scrapeforge-ai)**
 
 ---
 
